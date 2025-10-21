@@ -1,0 +1,636 @@
+{
+  "source_pptx": "D:\\课件\\自动化\\pptx_app\\pptx_input\\7.1.3.力的作用是相互的.pptx",
+  "title": "7.1.3.力的作用是相互的",
+  "plan": [
+    {
+      "slot": "1-1",
+      "text": "力的作用\u000b是相互的"
+    },
+    {
+      "slot": "2-1",
+      "text": ""
+    },
+    {
+      "slot": "2-2",
+      "text": ""
+    },
+    {
+      "slot": "2-3",
+      "text": "知识要点梳理 "
+    },
+    {
+      "slot": "2-4",
+      "text": "1. 力的作用是相互的"
+    },
+    {
+      "slot": "2-5",
+      "text": "一个物体对另一个物体施力时，另一个物体也同时对它施加了方向相反的力。"
+    },
+    {
+      "slot": "2-6",
+      "text": "桌面"
+    },
+    {
+      "slot": "2-7",
+      "text": "木块"
+    },
+    {
+      "slot": "2-8",
+      "text": "木块"
+    },
+    {
+      "slot": "2-9",
+      "text": "桌面"
+    },
+    {
+      "slot": "2-10",
+      "text": ""
+    },
+    {
+      "slot": "2-11",
+      "text": ""
+    },
+    {
+      "slot": "3-1",
+      "text": ""
+    },
+    {
+      "slot": "3-2",
+      "text": ""
+    },
+    {
+      "slot": "3-3",
+      "text": "知识要点梳理 "
+    },
+    {
+      "slot": "3-4",
+      "text": "物体间相互作用的力，也称为作用力和反作用力，如果把其中一个力叫作作用力，则另一个力叫作反作用力。"
+    },
+    {
+      "slot": "3-5",
+      "text": "2. 作用力和反作用力"
+    },
+    {
+      "slot": "3-6",
+      "text": ""
+    },
+    {
+      "slot": "3-7",
+      "text": ""
+    },
+    {
+      "slot": "3-8",
+      "text": "施力物体"
+    },
+    {
+      "slot": "3-9",
+      "text": "受力物体"
+    },
+    {
+      "slot": "3-10",
+      "text": "施力物体"
+    },
+    {
+      "slot": "3-11",
+      "text": "受力物体"
+    },
+    {
+      "slot": "3-12",
+      "text": "作用力"
+    },
+    {
+      "slot": "3-13",
+      "text": "反作用力"
+    },
+    {
+      "slot": "4-1",
+      "text": ""
+    },
+    {
+      "slot": "4-2",
+      "text": ""
+    },
+    {
+      "slot": "4-3",
+      "text": "知识要点梳理 "
+    },
+    {
+      "slot": "4-4",
+      "text": "3. 作用力和反作用力的关系"
+    },
+    {
+      "slot": "4-5",
+      "text": "相等"
+    },
+    {
+      "slot": "4-6",
+      "text": "相反"
+    },
+    {
+      "slot": "4-7",
+      "text": "作用在同一直线上"
+    },
+    {
+      "slot": "4-8",
+      "text": "作用在两个不同的物体上"
+    },
+    {
+      "slot": "4-9",
+      "text": "同时产生、同时消失、同增同减"
+    },
+    {
+      "slot": "5-1",
+      "text": ""
+    },
+    {
+      "slot": "5-2",
+      "text": ""
+    },
+    {
+      "slot": "5-3",
+      "text": "巩固练习突破"
+    },
+    {
+      "slot": "5-4",
+      "text": "【例1】在航空领域，曾发生过小鸟撞毁飞机的事件。下列关于小鸟和飞机相撞时的说法正确的是（     ）\nA.小鸟受到的力大\nB.飞机受到的力大\nC.小鸟和飞机的受力一样大\nD.主动撞击的一方产生的力大"
+    },
+    {
+      "slot": "5-5",
+      "text": "C"
+    },
+    {
+      "slot": "6-1",
+      "text": ""
+    },
+    {
+      "slot": "6-2",
+      "text": ""
+    },
+    {
+      "slot": "6-3",
+      "text": "巩固练习突破"
+    },
+    {
+      "slot": "6-4",
+      "text": "【例2】如图所示，人坐在小船上，用力向前推另一艘小船时，人和自己坐的小船却向后移动。由上述现象，不能得出的结论是（　 　）\nA.物体间力的作用是相互的\nB.施力物体同时又是受力物体\nC.力能改变物体的运动状态\nD.力的作用效果与力的作用点有关"
+    },
+    {
+      "slot": "6-5",
+      "text": "D"
+    },
+    {
+      "slot": "7-1",
+      "text": ""
+    },
+    {
+      "slot": "7-2",
+      "text": ""
+    },
+    {
+      "slot": "7-3",
+      "text": "巩固练习突破"
+    },
+    {
+      "slot": "7-4",
+      "text": "【例3】划船时，桨向 　后　（填“前”或“后”）划水，船就会向前运动，这说明物体间力的作用是\u000b 　相互的　，还说明力可以改变物体的 　运动状。如图所示，为了使船头向右转，请写出一种可行的操作方法： 　将左桨向后划水，右桨向前划水　。"
+    },
+    {
+      "slot": "7-5",
+      "text": "后　"
+    },
+    {
+      "slot": "7-6",
+      "text": "相互的　"
+    },
+    {
+      "slot": "7-7",
+      "text": "运动状态　"
+    },
+    {
+      "slot": "7-8",
+      "text": "将左桨向后划水，右桨向前划水　"
+    },
+    {
+      "slot": "8-1",
+      "text": ""
+    },
+    {
+      "slot": "8-2",
+      "text": ""
+    },
+    {
+      "slot": "8-3",
+      "text": "巩固练习突破"
+    },
+    {
+      "slot": "8-4",
+      "text": "【例4】如图所示为小明同学设计的一种蒸汽船的原理图，从图中可以看出，促使该船前进的力的施力物体是什么？船能前进的原理是什么？"
+    },
+    {
+      "slot": "8-5",
+      "text": "解析：促使该船前进的力的施力物体是水蒸气。船能前进的原理是物体间力的作用是相互的。"
+    }
+  ],
+  "slot_to_shape": {
+    "1-1": {
+      "slide": 1,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 2,
+      "shape_name": "Text Placeholder 1"
+    },
+    "2-1": {
+      "slide": 2,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 3,
+      "shape_name": "Rounded Rectangle 2"
+    },
+    "2-2": {
+      "slide": 2,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 11,
+      "shape_name": "Rounded Rectangle 10"
+    },
+    "2-3": {
+      "slide": 2,
+      "ordinal": 3,
+      "shape_index": 3,
+      "shape_id": 13,
+      "shape_name": "文本占位符 12"
+    },
+    "2-4": {
+      "slide": 2,
+      "ordinal": 4,
+      "shape_index": 4,
+      "shape_id": 8,
+      "shape_name": "TextBox 7"
+    },
+    "2-5": {
+      "slide": 2,
+      "ordinal": 5,
+      "shape_index": 5,
+      "shape_id": 20,
+      "shape_name": "TextBox 19"
+    },
+    "2-6": {
+      "slide": 2,
+      "ordinal": 6,
+      "shape_index": 6,
+      "shape_id": 17,
+      "shape_name": "TextBox 16"
+    },
+    "2-7": {
+      "slide": 2,
+      "ordinal": 7,
+      "shape_index": 7,
+      "shape_id": 18,
+      "shape_name": "TextBox 17"
+    },
+    "2-8": {
+      "slide": 2,
+      "ordinal": 8,
+      "shape_index": 8,
+      "shape_id": 19,
+      "shape_name": "TextBox 18"
+    },
+    "2-9": {
+      "slide": 2,
+      "ordinal": 9,
+      "shape_index": 9,
+      "shape_id": 22,
+      "shape_name": "TextBox 21"
+    },
+    "2-10": {
+      "slide": 2,
+      "ordinal": 10,
+      "shape_index": 14,
+      "shape_id": 39,
+      "shape_name": "Oval 38"
+    },
+    "2-11": {
+      "slide": 2,
+      "ordinal": 11,
+      "shape_index": 15,
+      "shape_id": 40,
+      "shape_name": "Oval 39"
+    },
+    "3-1": {
+      "slide": 3,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 3,
+      "shape_name": "Rounded Rectangle 2"
+    },
+    "3-2": {
+      "slide": 3,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 11,
+      "shape_name": "Rounded Rectangle 10"
+    },
+    "3-3": {
+      "slide": 3,
+      "ordinal": 3,
+      "shape_index": 3,
+      "shape_id": 13,
+      "shape_name": "文本占位符 12"
+    },
+    "3-4": {
+      "slide": 3,
+      "ordinal": 4,
+      "shape_index": 4,
+      "shape_id": 21,
+      "shape_name": "TextBox 20"
+    },
+    "3-5": {
+      "slide": 3,
+      "ordinal": 5,
+      "shape_index": 5,
+      "shape_id": 17,
+      "shape_name": "TextBox 16"
+    },
+    "3-6": {
+      "slide": 3,
+      "ordinal": 6,
+      "shape_index": 6,
+      "shape_id": 12,
+      "shape_name": "object 3"
+    },
+    "3-7": {
+      "slide": 3,
+      "ordinal": 7,
+      "shape_index": 7,
+      "shape_id": 14,
+      "shape_name": "object 13"
+    },
+    "3-8": {
+      "slide": 3,
+      "ordinal": 8,
+      "shape_index": 8,
+      "shape_id": 15,
+      "shape_name": "object 20"
+    },
+    "3-9": {
+      "slide": 3,
+      "ordinal": 9,
+      "shape_index": 9,
+      "shape_id": 16,
+      "shape_name": "object 20"
+    },
+    "3-10": {
+      "slide": 3,
+      "ordinal": 10,
+      "shape_index": 11,
+      "shape_id": 25,
+      "shape_name": "object 20"
+    },
+    "3-11": {
+      "slide": 3,
+      "ordinal": 11,
+      "shape_index": 12,
+      "shape_id": 26,
+      "shape_name": "object 20"
+    },
+    "3-12": {
+      "slide": 3,
+      "ordinal": 12,
+      "shape_index": 14,
+      "shape_id": 31,
+      "shape_name": "object 11"
+    },
+    "3-13": {
+      "slide": 3,
+      "ordinal": 13,
+      "shape_index": 15,
+      "shape_id": 32,
+      "shape_name": "object 15"
+    },
+    "4-1": {
+      "slide": 4,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 3,
+      "shape_name": "Rounded Rectangle 2"
+    },
+    "4-2": {
+      "slide": 4,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 11,
+      "shape_name": "Rounded Rectangle 10"
+    },
+    "4-3": {
+      "slide": 4,
+      "ordinal": 3,
+      "shape_index": 3,
+      "shape_id": 13,
+      "shape_name": "文本占位符 12"
+    },
+    "4-4": {
+      "slide": 4,
+      "ordinal": 4,
+      "shape_index": 4,
+      "shape_id": 17,
+      "shape_name": "TextBox 16"
+    },
+    "4-5": {
+      "slide": 4,
+      "ordinal": 5,
+      "shape_index": 6,
+      "shape_id": 34,
+      "shape_name": "TextBox 33"
+    },
+    "4-6": {
+      "slide": 4,
+      "ordinal": 6,
+      "shape_index": 7,
+      "shape_id": 35,
+      "shape_name": "TextBox 34"
+    },
+    "4-7": {
+      "slide": 4,
+      "ordinal": 7,
+      "shape_index": 8,
+      "shape_id": 36,
+      "shape_name": "TextBox 35"
+    },
+    "4-8": {
+      "slide": 4,
+      "ordinal": 8,
+      "shape_index": 9,
+      "shape_id": 37,
+      "shape_name": "TextBox 36"
+    },
+    "4-9": {
+      "slide": 4,
+      "ordinal": 9,
+      "shape_index": 10,
+      "shape_id": 38,
+      "shape_name": "TextBox 37"
+    },
+    "5-1": {
+      "slide": 5,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 4,
+      "shape_name": "矩形: 圆角 2"
+    },
+    "5-2": {
+      "slide": 5,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 5,
+      "shape_name": "矩形: 圆角 10"
+    },
+    "5-3": {
+      "slide": 5,
+      "ordinal": 3,
+      "shape_index": 3,
+      "shape_id": 6,
+      "shape_name": "文本占位符 12"
+    },
+    "5-4": {
+      "slide": 5,
+      "ordinal": 4,
+      "shape_index": 5,
+      "shape_id": 8,
+      "shape_name": "TextBox 7"
+    },
+    "5-5": {
+      "slide": 5,
+      "ordinal": 5,
+      "shape_index": 6,
+      "shape_id": 3,
+      "shape_name": "TextBox 2"
+    },
+    "6-1": {
+      "slide": 6,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 4,
+      "shape_name": "矩形: 圆角 2"
+    },
+    "6-2": {
+      "slide": 6,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 5,
+      "shape_name": "矩形: 圆角 10"
+    },
+    "6-3": {
+      "slide": 6,
+      "ordinal": 3,
+      "shape_index": 3,
+      "shape_id": 6,
+      "shape_name": "文本占位符 12"
+    },
+    "6-4": {
+      "slide": 6,
+      "ordinal": 4,
+      "shape_index": 5,
+      "shape_id": 8,
+      "shape_name": "TextBox 7"
+    },
+    "6-5": {
+      "slide": 6,
+      "ordinal": 5,
+      "shape_index": 6,
+      "shape_id": 3,
+      "shape_name": "TextBox 2"
+    },
+    "7-1": {
+      "slide": 7,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 4,
+      "shape_name": "矩形: 圆角 2"
+    },
+    "7-2": {
+      "slide": 7,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 5,
+      "shape_name": "矩形: 圆角 10"
+    },
+    "7-3": {
+      "slide": 7,
+      "ordinal": 3,
+      "shape_index": 3,
+      "shape_id": 6,
+      "shape_name": "文本占位符 12"
+    },
+    "7-4": {
+      "slide": 7,
+      "ordinal": 4,
+      "shape_index": 5,
+      "shape_id": 22,
+      "shape_name": "yt_shape_10027"
+    },
+    "7-5": {
+      "slide": 7,
+      "ordinal": 5,
+      "shape_index": 6,
+      "shape_id": 23,
+      "shape_name": "TextBox 22"
+    },
+    "7-6": {
+      "slide": 7,
+      "ordinal": 6,
+      "shape_index": 7,
+      "shape_id": 24,
+      "shape_name": "TextBox 23"
+    },
+    "7-7": {
+      "slide": 7,
+      "ordinal": 7,
+      "shape_index": 8,
+      "shape_id": 25,
+      "shape_name": "TextBox 24"
+    },
+    "7-8": {
+      "slide": 7,
+      "ordinal": 8,
+      "shape_index": 9,
+      "shape_id": 26,
+      "shape_name": "TextBox 25"
+    },
+    "8-1": {
+      "slide": 8,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 4,
+      "shape_name": "矩形: 圆角 2"
+    },
+    "8-2": {
+      "slide": 8,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 5,
+      "shape_name": "矩形: 圆角 10"
+    },
+    "8-3": {
+      "slide": 8,
+      "ordinal": 3,
+      "shape_index": 3,
+      "shape_id": 6,
+      "shape_name": "文本占位符 12"
+    },
+    "8-4": {
+      "slide": 8,
+      "ordinal": 4,
+      "shape_index": 5,
+      "shape_id": 22,
+      "shape_name": "yt_shape_10027"
+    },
+    "8-5": {
+      "slide": 8,
+      "ordinal": 5,
+      "shape_index": 7,
+      "shape_id": 16,
+      "shape_name": "TextBox 15"
+    }
+  },
+  "slot_policy": "by_textbox_ordinal"
+}

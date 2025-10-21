@@ -1,0 +1,287 @@
+{
+  "source_txt": "D:\\课件\\自动化\\pptx_app\\TXT\\惯性与质量_pptx_plan.txt",
+  "title": "惯性与质量",
+  "plan": [
+    {
+      "slot": "1-1",
+      "text": "\n惯性与质量",
+      "math": []
+    },
+    {
+      "slot": "1-2",
+      "text": "\n惯性与质量",
+      "math": []
+    },
+    {
+      "slot": "2-1",
+      "text": "\n紧急刹车时，乘客会被安全带拉住防止前冲；质量大的卡车比质量小的轿车更难快速刹车。",
+      "math": []
+    },
+    {
+      "slot": "2-2",
+      "text": "\n思考一下：为什么质量大的物体更难改变运动状态？惯性的大小与什么因素有关？",
+      "math": []
+    },
+    {
+      "slot": "3-1",
+      "text": "\n1. 惯性的定义",
+      "math": []
+    },
+    {
+      "slot": "3-2",
+      "text": "\n惯性是物体保持匀速直线运动状态或静止状态的固有属性，一切物体m_a都具有惯性。惯性不是力，而是物体本身的一种性质，始终存在且与外界条件无关。例如，行驶的汽车刹车后继续滑行 due to 惯性。惯性的大小只由质量决定，与速度或受力无关。",
+      "math": [
+        "m_a"
+      ]
+    },
+    {
+      "slot": "4-1",
+      "text": "\n2. 惯性与质量的关系",
+      "math": []
+    },
+    {
+      "slot": "4-2",
+      "text": "\n质量是物体惯性大小的唯一量度，质量越大，惯性越大。这意味着质量大的物体更难改变其运动状态，如加速、减速或转弯。例如，推动空车比满载车容易，因为质量小惯性小。惯性大小无具体数值或单位，只与质量成正比。",
+      "math": []
+    },
+    {
+      "slot": "5-1",
+      "text": "\n3. 惯性与力的区别",
+      "math": []
+    },
+    {
+      "slot": "5-2",
+      "text": "\n惯性是物体保持运动状态的性质，而力是物体间的相互作用。惯性始终存在，力只在相互作用时存在；惯性无方向，力有大小、方向和作用点。例如，物体不受力时靠惯性运动，受力时运动状态改变。说“物体受到惯性作用”是错误的，因为惯性不是力。",
+      "math": []
+    },
+    {
+      "slot": "6-1",
+      "text": "\n4. 惯性与速度的关系",
+      "math": []
+    },
+    {
+      "slot": "6-2",
+      "text": "\n惯性只与质量有关，与速度大小无关。速度表示运动快慢，但惯性是固有属性。例如，高速运动的汽车和质量相同的静止汽车惯性相同，只是速度不同。改变高速物体的运动状态需要更大的力，但这是因为加速度公式F=ma，不是惯性变化。",
+      "math": []
+    },
+    {
+      "slot": "7-1",
+      "text": "\n5. 应用惯性分析实际问题",
+      "math": []
+    },
+    {
+      "slot": "7-2",
+      "text": "\n利用牛顿第一定律分析惯性现象时，先确定研究对象，分析原运动状态，找出受力部分，明确不受力部分靠惯性保持状态。例如，小车突然停止时，碗中水由于惯性继续运动而洒出。惯性现象常见于日常生活，如跳远助跑利用惯性提高成绩。",
+      "math": []
+    },
+    {
+      "slot": "8-1",
+      "text": "\n1. 关于惯性的大小，下面说法中正确的是（ ）\n\nA．两个质量相同的物体，速度大的不容易停下来，所以速度大的物体惯性大\n\nB．在月球上举重比在地球上容易，所以质量相同的物体在月球上比在地球上惯性小\n\nC．推动地面上静止的物体，要比维持这个物体做匀速运动所需的力大，所以物体静止时惯性大\n\nD．两个质量相同的物体，不论速度大小，它们的惯性的大小一定相同",
+      "math": []
+    },
+    {
+      "slot": "8-2",
+      "text": "\nD",
+      "math": []
+    },
+    {
+      "slot": "9-1",
+      "text": "\n2. 下列说法中正确的是（ ）\n\nA．惯性是物体只有在匀速运动或静止时才表现出来的性质\n\nB．物体的惯性是指物体不受外力作用时保持匀速直线运动状态或静止状态的性质\n\nC．物体不受外力作用时，保持匀速直线运动状态或静止状态，有惯性；受到外力作用时，不能保持匀速直线运动状态或静止状态，因此无惯性\n\nD．惯性是物体的属性，与物体的运动状态和是否受力均无关",
+      "math": []
+    },
+    {
+      "slot": "9-2",
+      "text": "\nD",
+      "math": []
+    },
+    {
+      "slot": "10-1",
+      "text": "\n3. （多选）在水平路面上有一辆匀速行驶的小车，车上固定着盛满水的碗。若突然发现碗中的水向右洒出，如图所示，则关于小车在此种情况下的运动，下列描述正确的是（ ）\n\nA．小车匀速向左运动                      B．小车可能突然向左加速运动\n\nC．小车可能突然向左减速运动              D．小车可能突然向右减速运动",
+      "math": []
+    },
+    {
+      "slot": "10-2",
+      "text": "\nBD",
+      "math": []
+    },
+    {
+      "slot": "11-1",
+      "text": "\n4. 如图所示，在一辆表面光滑的小车上，有质量分别为m₁和m₂的两个小球(m₁>m₂)随车一起匀速运动。当车突然停止时，如不考虑其他阻力，设车无限长，则两个小球（ ）\n\nA．一定相碰  \tB．一定不相碰\n\nC．不一定相碰\tD．难以确定",
+      "math": []
+    },
+    {
+      "slot": "11-2",
+      "text": "\nB",
+      "math": []
+    },
+    {
+      "slot": "12-1",
+      "text": "\n谢谢观看",
+      "math": []
+    }
+  ],
+  "slot_to_shape": {
+    "1-1": {
+      "slide": 1,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 2,
+      "shape_name": "Rectangle 1"
+    },
+    "1-2": {
+      "slide": 1,
+      "ordinal": 2,
+      "shape_index": 3,
+      "shape_id": 4,
+      "shape_name": "Rectangle 3"
+    },
+    "2-1": {
+      "slide": 2,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 4,
+      "shape_name": "TextBox 3"
+    },
+    "2-2": {
+      "slide": 2,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 5,
+      "shape_name": "TextBox 4"
+    },
+    "3-1": {
+      "slide": 3,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 7,
+      "shape_name": "TextBox 6"
+    },
+    "3-2": {
+      "slide": 3,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 8,
+      "shape_name": "TextBox 7"
+    },
+    "4-1": {
+      "slide": 4,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 7,
+      "shape_name": "TextBox 6"
+    },
+    "4-2": {
+      "slide": 4,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 8,
+      "shape_name": "TextBox 7"
+    },
+    "5-1": {
+      "slide": 5,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 7,
+      "shape_name": "TextBox 6"
+    },
+    "5-2": {
+      "slide": 5,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 8,
+      "shape_name": "TextBox 7"
+    },
+    "6-1": {
+      "slide": 6,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 7,
+      "shape_name": "TextBox 6"
+    },
+    "6-2": {
+      "slide": 6,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 8,
+      "shape_name": "TextBox 7"
+    },
+    "7-1": {
+      "slide": 7,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 7,
+      "shape_name": "TextBox 6"
+    },
+    "7-2": {
+      "slide": 7,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 8,
+      "shape_name": "TextBox 7"
+    },
+    "8-1": {
+      "slide": 8,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 5,
+      "shape_name": "TextBox 4"
+    },
+    "8-2": {
+      "slide": 8,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 4,
+      "shape_name": "TextBox 3"
+    },
+    "9-1": {
+      "slide": 9,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 5,
+      "shape_name": "TextBox 4"
+    },
+    "9-2": {
+      "slide": 9,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 4,
+      "shape_name": "TextBox 3"
+    },
+    "10-1": {
+      "slide": 10,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 5,
+      "shape_name": "TextBox 4"
+    },
+    "10-2": {
+      "slide": 10,
+      "ordinal": 2,
+      "shape_index": 3,
+      "shape_id": 7,
+      "shape_name": "TextBox 6"
+    },
+    "11-1": {
+      "slide": 11,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 5,
+      "shape_name": "TextBox 4"
+    },
+    "11-2": {
+      "slide": 11,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 6,
+      "shape_name": "TextBox 5"
+    },
+    "12-1": {
+      "slide": 12,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 2,
+      "shape_name": "Rectangle 1"
+    }
+  },
+  "slot_policy": "by_textbox_ordinal"
+}

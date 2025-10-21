@@ -1,0 +1,519 @@
+{
+  "source_txt": "D:\\课件\\自动化\\pptx_app\\TXT\\7.1.8.重心_pptx_plan.txt",
+  "title": "7.1.8.重心",
+  "plan": [
+    {
+      "slot": "1-1",
+      "text": "重心",
+      "math": []
+    },
+    {
+      "slot": "2-3",
+      "text": "知识要点梳理 ",
+      "math": []
+    },
+    {
+      "slot": "2-4",
+      "text": "1. 重心",
+      "math": []
+    },
+    {
+      "slot": "2-5",
+      "text": "地球吸引物体的每个部分F_a。但是，对于整个物体，重力作用的(a)/(y)表现就好像它作用在某一个点上，\n这个点叫作物体的重心。\n重心是物体各部分受重力作用的等效作用点，\n作图时，一般将重力的作用点画在重心上。",
+      "math": [
+        "F_a",
+        "(a)/(y)"
+      ]
+    },
+    {
+      "slot": "3-3",
+      "text": "知识要点梳理 ",
+      "math": []
+    },
+    {
+      "slot": "3-4",
+      "text": "2. 重心的位置",
+      "math": []
+    },
+    {
+      "slot": "3-5",
+      "text": "形状规则、质量分布均匀的物体，它的重心在它的几何中心上。",
+      "math": []
+    },
+    {
+      "slot": "3-7",
+      "text": "G",
+      "math": []
+    },
+    {
+      "slot": "4-3",
+      "text": "知识要点梳理 ",
+      "math": []
+    },
+    {
+      "slot": "4-4",
+      "text": "2. 重心的位置",
+      "math": []
+    },
+    {
+      "slot": "4-5",
+      "text": "质量分布不均匀的物体，重心的位置除与物体的\n形状有关外，还与物体的质量分布有关。",
+      "math": []
+    },
+    {
+      "slot": "5-3",
+      "text": "知识要点梳理 ",
+      "math": []
+    },
+    {
+      "slot": "5-4",
+      "text": "2. 重心的位置",
+      "math": []
+    },
+    {
+      "slot": "5-5",
+      "text": "物体的重心不一定在物体上，例如，铁环、光盘的重心均在圆环中心处，不在环上。",
+      "math": []
+    },
+    {
+      "slot": "5-7",
+      "text": "G",
+      "math": []
+    },
+    {
+      "slot": "6-3",
+      "text": "知识要点梳理 ",
+      "math": []
+    },
+    {
+      "slot": "6-4",
+      "text": "3. 确定特殊物体重心的方法",
+      "math": []
+    },
+    {
+      "slot": "6-5",
+      "text": "悬挂法",
+      "math": []
+    },
+    {
+      "slot": "7-3",
+      "text": "知识要点梳理 ",
+      "math": []
+    },
+    {
+      "slot": "7-4",
+      "text": "3. 确定特殊物体重心的方法",
+      "math": []
+    },
+    {
+      "slot": "7-5",
+      "text": "支撑法",
+      "math": []
+    },
+    {
+      "slot": "8-3",
+      "text": "巩固练习突破",
+      "math": []
+    },
+    {
+      "slot": "8-4",
+      "text": "【例1】病人在医院里输液时，药液一滴滴从玻璃瓶中滴下，在药液不断滴下的过程中，玻璃瓶连同瓶中的液体共同的重心将（　　）\nA. 一直下降\nB. 一直上升\nC. 先降后升\nD. 先升后降",
+      "math": []
+    },
+    {
+      "slot": "8-5",
+      "text": "C",
+      "math": []
+    },
+    {
+      "slot": "9-3",
+      "text": "巩固练习突破",
+      "math": []
+    },
+    {
+      "slot": "9-4",
+      "text": "【例2】关于重心，下列说法正确的是（       ）\nA.空心的足球没有重心\nB.物体的重心不一定在物体上\nC.将质地均匀的木球的中心挖去后，木球的重心就消失了\nD.物体受到的重力全部真实地作用在重心上",
+      "math": []
+    },
+    {
+      "slot": "9-5",
+      "text": "B",
+      "math": []
+    },
+    {
+      "slot": "10-3",
+      "text": "巩固练习突破",
+      "math": []
+    },
+    {
+      "slot": "10-4",
+      "text": "【例3】一辆小车载人后停在水平放置的地磅上时，其左前轮、右前轮、左后轮、右后轮对地磅的压力分别为4750N、4 80N、4040N、3960N。假设该小车四个轮子的轴心围成一个长方形，O为几何中心，AB、CD为两条对称轴，如图所示。若再于车上放一重物，能使整辆车所受重力的作用线通过O点，则该重物的重心应落在______________。",
+      "math": []
+    },
+    {
+      "slot": "10-5",
+      "text": "∠AOD区域内",
+      "math": []
+    }
+  ],
+  "slot_to_shape": {
+    "1-1": {
+      "slide": 1,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 2,
+      "shape_name": "Text Placeholder 1"
+    },
+    "2-1": {
+      "slide": 2,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 3,
+      "shape_name": "Rounded Rectangle 2"
+    },
+    "2-2": {
+      "slide": 2,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 11,
+      "shape_name": "Rounded Rectangle 10"
+    },
+    "2-3": {
+      "slide": 2,
+      "ordinal": 3,
+      "shape_index": 3,
+      "shape_id": 13,
+      "shape_name": "文本占位符 12"
+    },
+    "2-4": {
+      "slide": 2,
+      "ordinal": 4,
+      "shape_index": 4,
+      "shape_id": 8,
+      "shape_name": "TextBox 7"
+    },
+    "2-5": {
+      "slide": 2,
+      "ordinal": 5,
+      "shape_index": 5,
+      "shape_id": 20,
+      "shape_name": "TextBox 19"
+    },
+    "3-1": {
+      "slide": 3,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 3,
+      "shape_name": "Rounded Rectangle 2"
+    },
+    "3-2": {
+      "slide": 3,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 11,
+      "shape_name": "Rounded Rectangle 10"
+    },
+    "3-3": {
+      "slide": 3,
+      "ordinal": 3,
+      "shape_index": 3,
+      "shape_id": 13,
+      "shape_name": "文本占位符 12"
+    },
+    "3-4": {
+      "slide": 3,
+      "ordinal": 4,
+      "shape_index": 4,
+      "shape_id": 8,
+      "shape_name": "TextBox 7"
+    },
+    "3-5": {
+      "slide": 3,
+      "ordinal": 5,
+      "shape_index": 5,
+      "shape_id": 20,
+      "shape_name": "TextBox 19"
+    },
+    "3-6": {
+      "slide": 3,
+      "ordinal": 6,
+      "shape_index": 6,
+      "shape_id": 2,
+      "shape_name": "Oval 1"
+    },
+    "3-7": {
+      "slide": 3,
+      "ordinal": 7,
+      "shape_index": 8,
+      "shape_id": 14,
+      "shape_name": "TextBox 13"
+    },
+    "4-1": {
+      "slide": 4,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 3,
+      "shape_name": "Rounded Rectangle 2"
+    },
+    "4-2": {
+      "slide": 4,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 11,
+      "shape_name": "Rounded Rectangle 10"
+    },
+    "4-3": {
+      "slide": 4,
+      "ordinal": 3,
+      "shape_index": 3,
+      "shape_id": 13,
+      "shape_name": "文本占位符 12"
+    },
+    "4-4": {
+      "slide": 4,
+      "ordinal": 4,
+      "shape_index": 4,
+      "shape_id": 8,
+      "shape_name": "TextBox 7"
+    },
+    "4-5": {
+      "slide": 4,
+      "ordinal": 5,
+      "shape_index": 5,
+      "shape_id": 20,
+      "shape_name": "TextBox 19"
+    },
+    "5-1": {
+      "slide": 5,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 3,
+      "shape_name": "Rounded Rectangle 2"
+    },
+    "5-2": {
+      "slide": 5,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 11,
+      "shape_name": "Rounded Rectangle 10"
+    },
+    "5-3": {
+      "slide": 5,
+      "ordinal": 3,
+      "shape_index": 3,
+      "shape_id": 13,
+      "shape_name": "文本占位符 12"
+    },
+    "5-4": {
+      "slide": 5,
+      "ordinal": 4,
+      "shape_index": 4,
+      "shape_id": 8,
+      "shape_name": "TextBox 7"
+    },
+    "5-5": {
+      "slide": 5,
+      "ordinal": 5,
+      "shape_index": 5,
+      "shape_id": 20,
+      "shape_name": "TextBox 19"
+    },
+    "5-6": {
+      "slide": 5,
+      "ordinal": 6,
+      "shape_index": 6,
+      "shape_id": 15,
+      "shape_name": "Oval 14"
+    },
+    "5-7": {
+      "slide": 5,
+      "ordinal": 7,
+      "shape_index": 7,
+      "shape_id": 26,
+      "shape_name": "TextBox 25"
+    },
+    "5-8": {
+      "slide": 5,
+      "ordinal": 8,
+      "shape_index": 8,
+      "shape_id": 27,
+      "shape_name": "Oval 26"
+    },
+    "6-1": {
+      "slide": 6,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 3,
+      "shape_name": "Rounded Rectangle 2"
+    },
+    "6-2": {
+      "slide": 6,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 11,
+      "shape_name": "Rounded Rectangle 10"
+    },
+    "6-3": {
+      "slide": 6,
+      "ordinal": 3,
+      "shape_index": 3,
+      "shape_id": 13,
+      "shape_name": "文本占位符 12"
+    },
+    "6-4": {
+      "slide": 6,
+      "ordinal": 4,
+      "shape_index": 4,
+      "shape_id": 8,
+      "shape_name": "TextBox 7"
+    },
+    "6-5": {
+      "slide": 6,
+      "ordinal": 5,
+      "shape_index": 5,
+      "shape_id": 20,
+      "shape_name": "TextBox 19"
+    },
+    "7-1": {
+      "slide": 7,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 3,
+      "shape_name": "Rounded Rectangle 2"
+    },
+    "7-2": {
+      "slide": 7,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 11,
+      "shape_name": "Rounded Rectangle 10"
+    },
+    "7-3": {
+      "slide": 7,
+      "ordinal": 3,
+      "shape_index": 3,
+      "shape_id": 13,
+      "shape_name": "文本占位符 12"
+    },
+    "7-4": {
+      "slide": 7,
+      "ordinal": 4,
+      "shape_index": 4,
+      "shape_id": 8,
+      "shape_name": "TextBox 7"
+    },
+    "7-5": {
+      "slide": 7,
+      "ordinal": 5,
+      "shape_index": 5,
+      "shape_id": 20,
+      "shape_name": "TextBox 19"
+    },
+    "8-1": {
+      "slide": 8,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 4,
+      "shape_name": "矩形: 圆角 2"
+    },
+    "8-2": {
+      "slide": 8,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 5,
+      "shape_name": "矩形: 圆角 10"
+    },
+    "8-3": {
+      "slide": 8,
+      "ordinal": 3,
+      "shape_index": 3,
+      "shape_id": 6,
+      "shape_name": "文本占位符 12"
+    },
+    "8-4": {
+      "slide": 8,
+      "ordinal": 4,
+      "shape_index": 5,
+      "shape_id": 8,
+      "shape_name": "TextBox 7"
+    },
+    "8-5": {
+      "slide": 8,
+      "ordinal": 5,
+      "shape_index": 6,
+      "shape_id": 3,
+      "shape_name": "TextBox 2"
+    },
+    "9-1": {
+      "slide": 9,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 4,
+      "shape_name": "矩形: 圆角 2"
+    },
+    "9-2": {
+      "slide": 9,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 5,
+      "shape_name": "矩形: 圆角 10"
+    },
+    "9-3": {
+      "slide": 9,
+      "ordinal": 3,
+      "shape_index": 3,
+      "shape_id": 6,
+      "shape_name": "文本占位符 12"
+    },
+    "9-4": {
+      "slide": 9,
+      "ordinal": 4,
+      "shape_index": 5,
+      "shape_id": 8,
+      "shape_name": "TextBox 7"
+    },
+    "9-5": {
+      "slide": 9,
+      "ordinal": 5,
+      "shape_index": 6,
+      "shape_id": 3,
+      "shape_name": "TextBox 2"
+    },
+    "10-1": {
+      "slide": 10,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 4,
+      "shape_name": "矩形: 圆角 2"
+    },
+    "10-2": {
+      "slide": 10,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 5,
+      "shape_name": "矩形: 圆角 10"
+    },
+    "10-3": {
+      "slide": 10,
+      "ordinal": 3,
+      "shape_index": 3,
+      "shape_id": 6,
+      "shape_name": "文本占位符 12"
+    },
+    "10-4": {
+      "slide": 10,
+      "ordinal": 4,
+      "shape_index": 5,
+      "shape_id": 22,
+      "shape_name": "yt_shape_10027"
+    },
+    "10-5": {
+      "slide": 10,
+      "ordinal": 5,
+      "shape_index": 6,
+      "shape_id": 9,
+      "shape_name": "TextBox 8"
+    }
+  },
+  "slot_policy": "by_textbox_ordinal"
+}

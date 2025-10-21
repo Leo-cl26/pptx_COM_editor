@@ -1,0 +1,287 @@
+{
+  "source_txt": "D:\\课件\\自动化\\pptx_app\\TXT\\平行四边形法则_pptx_plan.txt",
+  "title": "平行四边形法则",
+  "plan": [
+    {
+      "slot": "1-1",
+      "text": "\n平行四边形法则",
+      "math": []
+    },
+    {
+      "slot": "1-2",
+      "text": "\n平行四边形法则",
+      "math": []
+    },
+    {
+      "slot": "2-1",
+      "text": "\n在用弹簧测力计拉橡皮筋F=\\frac{m}{n}的实验中，两个互成角度的力可以通过平行四边形定则合成为一个力。生活中，如帆船受风力和水力的合力作用。",
+      "math": [
+        "F=\\frac{m}{n}"
+      ]
+    },
+    {
+      "slot": "2-2",
+      "text": "\n思考一下：如何用图形法则表示力的合成？",
+      "math": []
+    },
+    {
+      "slot": "3-1",
+      "text": "\n1. 平行四边形定则的定义",
+      "math": []
+    },
+    {
+      "slot": "3-2",
+      "text": "\n平行四边形定则是矢量合成的法则：以两个分力为邻边作平行四边形，这两个邻边之间的对角线就代表合力的大小和方向。这一定则适用于所有矢量合成，如位移、速度等。合力F的大小和方向由分力F₁、F₂和夹角θ决定。",
+      "math": []
+    },
+    {
+      "slot": "4-1",
+      "text": "\n2. 实验探究两个互成角度的力的合成规律",
+      "math": []
+    },
+    {
+      "slot": "4-2",
+      "text": "\n实验目的是验证平行四边形定则。原理是：用一个力F′作用使橡皮条伸长到O点，与两个力F₁、F₂共同作用效果相同，则F′是合力。理论值F由平行四边形定则作图得到。比较F和F′的大小和方向是否相同，以验证定则。",
+      "math": []
+    },
+    {
+      "slot": "5-1",
+      "text": "\n3. 实验步骤和注意事项",
+      "math": []
+    },
+    {
+      "slot": "5-2",
+      "text": "\n实验步骤：固定白纸，固定橡皮条，用两个弹簧测力计互成角度拉橡皮条到O点，记录读数和方向；用一个弹簧测力计拉同样位置。注意事项：结点O定位准确且同一次实验不变；拉力沿弹簧测力计轴线；细绳套与纸面平行；夹角不宜过大或过小，一般取60°～120°。",
+      "math": []
+    },
+    {
+      "slot": "6-1",
+      "text": "\n4. 数据处理和误差分析",
+      "math": []
+    },
+    {
+      "slot": "6-2",
+      "text": "\n数据处理：用标度作出F₁和F₂的图示，作平行四边形，对角线为F；作出F′的图示；比较F和F′。误差分析：弹簧测力计未调零、摩擦力、结点位置不准确、夹角不当等会造成误差。通过多次测量减小偶然误差。",
+      "math": []
+    },
+    {
+      "slot": "7-1",
+      "text": "\n5. 平行四边形定则的应用",
+      "math": []
+    },
+    {
+      "slot": "7-2",
+      "text": "\n平行四边形定则不仅用于力的合成，也用于其他矢量。在力的合成中，可以通过计算或作图求合力。例如，两个分力垂直时，合力大小F=𝒔𝒒𝒓𝒕  𝑭 𝟏 𝟐 + 𝑭 𝟐 𝟐  ，方向tanθ=  𝑭 2   𝑭 1  。当分力等大夹角θ时，F=2F₁cos( 𝜽 𝟐 )。特殊情况下，θ=120°时，F=F₁=F₂。",
+      "math": []
+    },
+    {
+      "slot": "8-1",
+      "text": "\n“验证力的平行四边形定则”的实验情况如图甲所示，其中A为固定橡皮筋的图钉，O为橡皮筋与细绳的结点，OB和OC为细绳，图乙是在白纸上根据实验结果画出的图示。\n\n(1) 图乙中的F与F′两力中，方向一定沿AO方向的是力______。\n\n(2) 本实验采用的主要科学方法是______。\n\nA. 理想实验法 B. 等效替代法 C. 控制变量法 D. 建立物理模型法\n\n(3) 实验中可减小误差的措施是______。\n\nA. 两个分力F₁、F₂的大小要越大越好\n\nB. 两个分力F₁、F₂间的夹角应越大越好\n\nC. 拉橡皮筋时，弹簧测力计、橡皮筋、细绳应贴近木板且与木板平面平行\n\nD. A、O间距离要适当，将橡皮筋拉至结点O时，拉力要适当大些",
+      "math": []
+    },
+    {
+      "slot": "8-2",
+      "text": "\n(1) F′ (2) B (3) CD",
+      "math": []
+    },
+    {
+      "slot": "9-1",
+      "text": "\n以下是某实验小组探究“二力合成规律”的过程。\n\n(1) 首先进行如下操作：①如图甲，轻质小圆环挂在橡皮条的一端，另一端固定；②如图乙，用手通过两个弹簧测力计共同拉动小圆环到O点；③撤去F₁、F₂，改用一个力F单独拉住小圆环，仍使其位于O点。同学们发现，力F单独作用，与F₁、F₂共同作用的效果是一样的，由于两次橡皮条伸长的长度相同，即______，所以F等于F₁、F₂的合力。\n\n(2) 然后实验小组探究了合力F与分力F₁、F₂的关系：①画出F₁、F₂和F；②用虚线将F的箭头端分别与F₁、F₂的箭头端连接，得到的启示是______；③多次实验，发现规律叫做______。",
+      "math": []
+    },
+    {
+      "slot": "9-2",
+      "text": "\n(1) 相同的作用效果 (2) 可能构成平行四边形 (3) 平行四边形定则",
+      "math": []
+    },
+    {
+      "slot": "10-1",
+      "text": "\n如图所示，用绳AC和BC吊起一个重50 N的物体，两绳AC、BC与竖直方向的夹角分别为30°和45°，求绳AC和BC对物体的拉力大小。",
+      "math": []
+    },
+    {
+      "slot": "10-2",
+      "text": "\n使用正交分解法。以物体为原点，建立直角坐标系。将重力分解，沿AC和BC方向平衡。 𝑭 𝑨𝑪  cos30° + 𝑭 𝑩𝑪  cos45° = 50 N,  𝑭 𝑨𝑪  sin30° = F_BC sin45°。解得F_AC = 50(  𝟑  - 1) N ≈ 50(1.732 - 1) = 36.6 N, F_BC = 25(  𝟔  -   𝟐 ) N ≈ 25(2.449 - 1.414) = 25.875 N。F_AC = 50(√3 - 1) N, F_BC = 25(√6 - √2) N",
+      "math": []
+    },
+    {
+      "slot": "11-1",
+      "text": "\n在同一平面内共点的四个力F₁=19 N、F₂=40 N、F₃=30 N和F₄=15 N，方向如图所示，求它们的合力。",
+      "math": []
+    },
+    {
+      "slot": "11-2",
+      "text": "\n使用正交分解法。建立坐标系，F₁沿x轴正方向。F₂与x轴夹角37°，F₃与x轴夹角143°，F₄沿y轴负方向。求x轴合力F_x = F₁ + F₂ cos37° - F₃ cos37° = 19 + 40×0.8 - 30×0.8 = 19 + 32 - 24 = 27 N。y轴合力 𝑭 𝒚  = F₂ sin37° + F₃ sin37° - F₄ = 40×0.6 + 30×0.6 - 15 = 24 + 18 - 15 = 27 N。合力F =    𝑭 𝒙 2 +  𝑭 𝒚 2   =   𝟐 𝟕 2 + 𝟐 𝟕 2   = 27  𝟐  ≈ 38.2 N，方向tanφ =   𝑭 𝒚    𝑭 𝒙  = 1，φ=45°。合力大小约38.2 N，方向与F₁夹角45°斜向上。",
+      "math": []
+    },
+    {
+      "slot": "12-1",
+      "text": "\n谢谢观看",
+      "math": []
+    }
+  ],
+  "slot_to_shape": {
+    "1-1": {
+      "slide": 1,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 2,
+      "shape_name": "Rectangle 1"
+    },
+    "1-2": {
+      "slide": 1,
+      "ordinal": 2,
+      "shape_index": 3,
+      "shape_id": 4,
+      "shape_name": "Rectangle 3"
+    },
+    "2-1": {
+      "slide": 2,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 4,
+      "shape_name": "TextBox 3"
+    },
+    "2-2": {
+      "slide": 2,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 5,
+      "shape_name": "TextBox 4"
+    },
+    "3-1": {
+      "slide": 3,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 7,
+      "shape_name": "TextBox 6"
+    },
+    "3-2": {
+      "slide": 3,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 8,
+      "shape_name": "TextBox 7"
+    },
+    "4-1": {
+      "slide": 4,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 7,
+      "shape_name": "TextBox 6"
+    },
+    "4-2": {
+      "slide": 4,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 8,
+      "shape_name": "TextBox 7"
+    },
+    "5-1": {
+      "slide": 5,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 7,
+      "shape_name": "TextBox 6"
+    },
+    "5-2": {
+      "slide": 5,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 8,
+      "shape_name": "TextBox 7"
+    },
+    "6-1": {
+      "slide": 6,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 7,
+      "shape_name": "TextBox 6"
+    },
+    "6-2": {
+      "slide": 6,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 8,
+      "shape_name": "TextBox 7"
+    },
+    "7-1": {
+      "slide": 7,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 7,
+      "shape_name": "TextBox 6"
+    },
+    "7-2": {
+      "slide": 7,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 8,
+      "shape_name": "TextBox 7"
+    },
+    "8-1": {
+      "slide": 8,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 5,
+      "shape_name": "TextBox 4"
+    },
+    "8-2": {
+      "slide": 8,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 6,
+      "shape_name": "TextBox 5"
+    },
+    "9-1": {
+      "slide": 9,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 5,
+      "shape_name": "TextBox 4"
+    },
+    "9-2": {
+      "slide": 9,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 6,
+      "shape_name": "TextBox 5"
+    },
+    "10-1": {
+      "slide": 10,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 5,
+      "shape_name": "TextBox 4"
+    },
+    "10-2": {
+      "slide": 10,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 6,
+      "shape_name": "TextBox 5"
+    },
+    "11-1": {
+      "slide": 11,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 5,
+      "shape_name": "TextBox 4"
+    },
+    "11-2": {
+      "slide": 11,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 6,
+      "shape_name": "TextBox 5"
+    },
+    "12-1": {
+      "slide": 12,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 2,
+      "shape_name": "Rectangle 1"
+    }
+  },
+  "slot_policy": "by_textbox_ordinal"
+}

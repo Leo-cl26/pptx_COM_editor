@@ -1,0 +1,287 @@
+{
+  "source_txt": "D:\\课件\\自动化\\pptx_app\\TXT\\牛顿第二定律_pptx_plan.txt",
+  "title": "牛顿第二定律",
+  "plan": [
+    {
+      "slot": "1-1",
+      "text": "\n牛顿第二定律",
+      "math": []
+    },
+    {
+      "slot": "1-2",
+      "text": "\n牛顿第二定律",
+      "math": []
+    },
+    {
+      "slot": "2-1",
+      "text": "\n推一辆空购物车比推一辆装满货物的购物车更容易加速；踢足球时，用力踢球，球飞得更远。",
+      "math": []
+    },
+    {
+      "slot": "2-2",
+      "text": "\n思考一下：在这2个例子中，力和质量如何影响物体的加速度？",
+      "math": []
+    },
+    {
+      "slot": "3-1",
+      "text": "\n1. 牛顿第二定律表达式F=ma的理解",
+      "math": []
+    },
+    {
+      "slot": "3-2",
+      "text": "\n牛顿第二定律的表达式F=m_a中，F、m、a三个物理量的单位必须统一为国际单位制。F表示物体所受的合力时，a对应合加速度；F表示某个分力时，a仅是该力产生的加速度。该表达式揭示了加速度与合外力成正比、与质量成反比的关系，是动力学核心公式。",
+      "math": [
+        "m_a"
+      ]
+    },
+    {
+      "slot": "4-1",
+      "text": "\n2. 牛顿第二定律的六个性质",
+      "math": []
+    },
+    {
+      "slot": "4-2",
+      "text": "\n牛顿第二定律具有因果性、矢量性、瞬时性、同体性、独立性和相对性。因果性指力是加速度的原因；矢量性指加速度方向与合力方向相同；瞬时性指加速度与合力同时变化；同体性指F、m、a对应同一物体；独立性指每个力独立产生加速度；相对性指定律仅适用于惯性参考系。",
+      "math": []
+    },
+    {
+      "slot": "5-1",
+      "text": "\n3. 加速度定义式与决定式的区别",
+      "math": []
+    },
+    {
+      "slot": "5-2",
+      "text": "\n加速度定义式a= 𝚫𝒗 𝚫𝒕 是测量加速度的方法，不揭示产生原因；决定式a= 𝑭 𝒎 揭示了加速度由合外力F和质量m共同决定。定义式适用于任何运动，决定式仅适用于牛顿第二定律范畴，强调加速度的因果关系。",
+      "math": []
+    },
+    {
+      "slot": "6-1",
+      "text": "\n4. 合外力与加速度的瞬时关系",
+      "math": []
+    },
+    {
+      "slot": "6-2",
+      "text": "\n加速度与合外力存在瞬时对应关系，合外力变化时加速度立即变化。例如弹簧系统中，撤去外力瞬间弹力不变，但绳子的张力会突变。这一性质体现了牛顿第二定律的瞬时性，是分析动态问题的基础。",
+      "math": []
+    },
+    {
+      "slot": "7-1",
+      "text": "\n5. 质量在牛顿第二定律中的属性",
+      "math": []
+    },
+    {
+      "slot": "7-2",
+      "text": "\n质量m是物体自身的属性，与所受合外力和加速度无关。由m= 𝑭 𝒂 可知，质量可通过测量加速度和合外力计算，但质量不随力或加速度变化。这纠正了\"质量与力成正比\"的错误观念。",
+      "math": []
+    },
+    {
+      "slot": "8-1",
+      "text": "\n1. (多选)下列对牛顿第二定律的表达式F=ma及其变形公式的理解，正确的是( )\n\nA. 由F=ma可知，物体所受的合外力与物体的质量和加速度成正比\n\nB. 由m= 𝑭 𝒂 可知，物体的质量与其所受的合外力成正比，与其运动的加速度成反比\n\nC. 由a= 𝑭 𝒎 可知，物体的加速度与其所受的合外力成正比，与其质量成反比\n\nD. 由m= 𝑭 𝒂 可知，物体的质量可以通过测量它的加速度和它所受到的合外力而求得",
+      "math": []
+    },
+    {
+      "slot": "8-2",
+      "text": "\nCD",
+      "math": []
+    },
+    {
+      "slot": "9-1",
+      "text": "\n2. (多选)对牛顿第二定律的理解正确的是( )\n\nA. 由F=ma可知，F与a成正比，m与a成反比\n\nB. 牛顿第二定律说明当物体有加速度时，物体才受到外力的作用\n\nC. 加速度的方向总跟合外力的方向一致\n\nD. 当外力停止作用时，加速度随之消失",
+      "math": []
+    },
+    {
+      "slot": "9-2",
+      "text": "\nCD",
+      "math": []
+    },
+    {
+      "slot": "10-1",
+      "text": "\n3. 如图所示，静止在光滑水平面上的物体A，一端靠着处于自然状态的弹簧。现对物体作用一水平恒力，在弹簧被压缩到最短的过程中，物体的速度和加速度变化的情况是( )\n\nA. 速度增大，加速度增大\n\nB. 速度增大，加速度减小\n\nC. 速度先增大后减小，加速度先减小后增大\n\nD. 速度先增大后减小，加速度先增大后减小",
+      "math": []
+    },
+    {
+      "slot": "10-2",
+      "text": "\nC",
+      "math": []
+    },
+    {
+      "slot": "11-1",
+      "text": "\n4. 如图所示，一个小球从竖直立在地面上的轻弹簧正上方某处自由下落，在小球与弹簧开始接触到弹簧被压缩到最短的过程中，小球的速度和加速度的变化情况是( )\n\nA. 加速度越来越大，速度越来越小\n\nB. 加速度和速度都是先增大后减小\n\nC. 速度先增大后减小，加速度方向先向下后向上\n\nD. 速度一直减小，加速度大小先减小后增大",
+      "math": []
+    },
+    {
+      "slot": "11-2",
+      "text": "\nC",
+      "math": []
+    },
+    {
+      "slot": "12-1",
+      "text": "\n谢谢观看",
+      "math": []
+    }
+  ],
+  "slot_to_shape": {
+    "1-1": {
+      "slide": 1,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 2,
+      "shape_name": "Rectangle 1"
+    },
+    "1-2": {
+      "slide": 1,
+      "ordinal": 2,
+      "shape_index": 3,
+      "shape_id": 4,
+      "shape_name": "Rectangle 3"
+    },
+    "2-1": {
+      "slide": 2,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 4,
+      "shape_name": "TextBox 3"
+    },
+    "2-2": {
+      "slide": 2,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 5,
+      "shape_name": "TextBox 4"
+    },
+    "3-1": {
+      "slide": 3,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 7,
+      "shape_name": "TextBox 6"
+    },
+    "3-2": {
+      "slide": 3,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 8,
+      "shape_name": "TextBox 7"
+    },
+    "4-1": {
+      "slide": 4,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 7,
+      "shape_name": "TextBox 6"
+    },
+    "4-2": {
+      "slide": 4,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 8,
+      "shape_name": "TextBox 7"
+    },
+    "5-1": {
+      "slide": 5,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 7,
+      "shape_name": "TextBox 6"
+    },
+    "5-2": {
+      "slide": 5,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 8,
+      "shape_name": "TextBox 7"
+    },
+    "6-1": {
+      "slide": 6,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 7,
+      "shape_name": "TextBox 6"
+    },
+    "6-2": {
+      "slide": 6,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 8,
+      "shape_name": "TextBox 7"
+    },
+    "7-1": {
+      "slide": 7,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 7,
+      "shape_name": "TextBox 6"
+    },
+    "7-2": {
+      "slide": 7,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 8,
+      "shape_name": "TextBox 7"
+    },
+    "8-1": {
+      "slide": 8,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 5,
+      "shape_name": "TextBox 4"
+    },
+    "8-2": {
+      "slide": 8,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 4,
+      "shape_name": "TextBox 3"
+    },
+    "9-1": {
+      "slide": 9,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 5,
+      "shape_name": "TextBox 4"
+    },
+    "9-2": {
+      "slide": 9,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 4,
+      "shape_name": "TextBox 3"
+    },
+    "10-1": {
+      "slide": 10,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 5,
+      "shape_name": "TextBox 4"
+    },
+    "10-2": {
+      "slide": 10,
+      "ordinal": 2,
+      "shape_index": 3,
+      "shape_id": 7,
+      "shape_name": "TextBox 6"
+    },
+    "11-1": {
+      "slide": 11,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 5,
+      "shape_name": "TextBox 4"
+    },
+    "11-2": {
+      "slide": 11,
+      "ordinal": 2,
+      "shape_index": 2,
+      "shape_id": 6,
+      "shape_name": "TextBox 5"
+    },
+    "12-1": {
+      "slide": 12,
+      "ordinal": 1,
+      "shape_index": 1,
+      "shape_id": 2,
+      "shape_name": "Rectangle 1"
+    }
+  },
+  "slot_policy": "by_textbox_ordinal"
+}

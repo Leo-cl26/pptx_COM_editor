@@ -1,0 +1,11 @@
+# Web frontend
+Flask>=2.3,<3.0
+Jinja2>=3.1,<4.0
+Werkzeug>=2.3,<3.0
+click>=8.1,<9.0
+
+# Windows COM automation (PowerPoint)
+pywin32>=306
+
+# Optional: production WSGI server (uncomment to use)
+# waitress>=2.1
